@@ -1,0 +1,111 @@
+﻿<mxfile host="app.diagrams.net" modified="2026-11-30T10:00:00.000Z" agent="opencode" version="24.0.0">
+  <diagram id="arch01" name="Kien truc tong quan">
+    <mxGraphModel dx="1200" dy="800" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="lb1" value="1. Developer" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#3D2A4D;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="300" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="desk" value="Desktop" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=15;fontColor=#3D2A4D;" vertex="1" parent="1">
+          <mxGeometry x="40" y="80" width="150" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ts1" value="Tailscale" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B1DDF0;strokeColor=#10739E;fontSize=15;fontColor=#0B3F57;" vertex="1" parent="1">
+          <mxGeometry x="225" y="80" width="110" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="term1" value="Terminal SSH" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=15;fontColor=#1F3864;" vertex="1" parent="1">
+          <mxGeometry x="370" y="80" width="140" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="phone" value="iPhone" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1D5E7;strokeColor=#9673A6;fontSize=15;fontColor=#3D2A4D;" vertex="1" parent="1">
+          <mxGeometry x="40" y="170" width="150" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ts2" value="Tailscale" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B1DDF0;strokeColor=#10739E;fontSize=15;fontColor=#0B3F57;" vertex="1" parent="1">
+          <mxGeometry x="225" y="170" width="110" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="term2" value="Termius SSH" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=15;fontColor=#1F3864;" vertex="1" parent="1">
+          <mxGeometry x="370" y="170" width="140" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=block;endArrow=block;strokeColor=#3D2A4D;" edge="1" parent="1" source="desk" target="ts1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=block;endArrow=block;strokeColor=#3D2A4D;" edge="1" parent="1" source="ts1" target="term1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=block;endArrow=block;strokeColor=#3D2A4D;" edge="1" parent="1" source="phone" target="ts2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=block;endArrow=block;strokeColor=#3D2A4D;" edge="1" parent="1" source="ts2" target="term2"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="vps" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2F5597;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="650" y="20" width="330" height="450" as="geometry" />
+        </mxCell>
+        <mxCell id="vpstitle" value="VPS" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#1F3864;" vertex="1" parent="1">
+          <mxGeometry x="650" y="30" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="cc" value="Phiên làm việc trên VPS" style="text;html=1;align=center;verticalAlign=middle;fontSize=19;fontStyle=1;fontColor=#1F3864;" vertex="1" parent="1">
+          <mxGeometry x="680" y="150" width="270" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ccsub" value="một phiên tmux cho mọi thiết bị" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#595959;" vertex="1" parent="1">
+          <mxGeometry x="680" y="180" width="270" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="live" value="Live apps" style="text;html=1;align=center;verticalAlign=middle;fontSize=19;fontStyle=1;fontColor=#375623;" vertex="1" parent="1">
+          <mxGeometry x="690" y="400" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#1F3864;" edge="1" parent="1" source="cc" target="live">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl5" value="chỉnh sửa trực tiếp" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontColor=#595959;" vertex="1" connectable="0" parent="e5">
+          <mxGeometry x="-0.2" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#3D2A4D;" edge="1" parent="1" source="term1" target="cc"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=block;strokeColor=#3D2A4D;" edge="1" parent="1" source="term2" target="cc"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="git" value="Git host" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontSize=15;fontColor=#1F3864;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="150" width="140" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="gitsub" value="lịch sử phiên bản (tùy chọn)" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontColor=#595959;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="222" width="180" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=block;endArrow=block;strokeColor=#1F3864;" edge="1" parent="1" source="cc" target="git"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="lbl8" value="push / pull" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontColor=#1F3864;" vertex="1" connectable="0" parent="e8">
+          <mxGeometry x="-0.1" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+
+        <mxCell id="lb2" value="2. Visitors" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#375623;" vertex="1" parent="1">
+          <mxGeometry x="40" y="300" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="vis" value="Visitors" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=15;fontColor=#284907;" vertex="1" parent="1">
+          <mxGeometry x="40" y="340" width="150" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="cf" value="Cloudflare" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;fontSize=15;fontColor=#7F4F00;" vertex="1" parent="1">
+          <mxGeometry x="230" y="340" width="140" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=block;endArrow=block;strokeColor=#284907;" edge="1" parent="1" source="vis" target="cf"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;startArrow=block;endArrow=block;strokeColor=#284907;" edge="1" parent="1" source="cf" target="live">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl10" value="Cloudflare Tunnel" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontColor=#284907;" vertex="1" connectable="0" parent="e10">
+          <mxGeometry x="-0.1" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+
+        <mxCell id="lb3" value="3. Other access" style="text;html=1;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#7A1F1F;" vertex="1" parent="1">
+          <mxGeometry x="40" y="450" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="pub" value="Truy cập trực tiếp&#10;địa chỉ IP công khai" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;fontSize=14;fontColor=#7A1F1F;" vertex="1" parent="1">
+          <mxGeometry x="40" y="490" width="170" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;strokeColor=#B85450;" edge="1" parent="1" source="pub" target="block">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl11" value="direct connection" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;fontColor=#7A1F1F;" vertex="1" connectable="0" parent="e11">
+          <mxGeometry x="-0.1" relative="1" as="geometry"><mxPoint as="offset" /></mxGeometry>
+        </mxCell>
+        <mxCell id="block" value="X" style="text;html=1;align=center;verticalAlign=middle;fontSize=34;fontStyle=1;fontColor=#C00000;" vertex="1" parent="1">
+          <mxGeometry x="620" y="488" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="blocksub" value="BỊ CHẶN bởi tường lửa" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#C00000;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="552" width="180" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
