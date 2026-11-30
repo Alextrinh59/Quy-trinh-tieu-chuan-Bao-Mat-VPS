@@ -120,6 +120,11 @@ Trong mười giai đoạn, hai giai đoạn quyết định là **giai đoạn 
 
 ## 2. Hiện trạng trước khi áp dụng
 
+<p align="center">
+  <img width="1400" alt="Kiến trúc tổng quan" src="diagrams/hien-trang-may-chu-moi.png" />
+</p>
+
+
 Một máy chủ mới có ba nhóm điểm yếu. Mỗi nhóm tương ứng với một phần của quy trình.
 
 | Điểm yếu | Hệ quả thực tế | Phần xử lý |
